@@ -1,0 +1,8 @@
+{
+  "name": "AI English Tutor",
+  "description": "A personalized AI-powered English tutor for programmers. Practice your speaking and writing skills through real-time voice conversations, get instant feedback, and learn vocabulary relevant to the tech industry.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": []
+}
